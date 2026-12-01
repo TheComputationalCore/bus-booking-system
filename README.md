@@ -37,7 +37,7 @@
 </p>
 
 <p align="center">
-  <em>Enterprise-grade full-stack bus ticketing and reservation platform featuring <strong>stateless JWT authentication, dynamic route search, atomic multi-passenger seat allocation, and persistent booking ledgers</strong>—engineered on a layered Spring Boot 3 &amp; React 18 architecture.</em>
+  <em> Full-stack bus ticketing and reservation platform featuring <strong>stateless JWT authentication, dynamic route search, atomic multi-passenger seat allocation, and persistent booking ledgers</strong>—engineered on a layered Spring Boot 3 &amp; React 18 architecture.</em>
 </p>
 
 <br />
